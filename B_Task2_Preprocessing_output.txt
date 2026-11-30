@@ -1,0 +1,49 @@
+Original dataset:
+ order_id  restaurant_rating payment_method cuisine_type  order_value
+     1001                4.5           Cash       Indian        250.0
+     1002                4.2           Card      Chinese        420.5
+     1003                NaN         Wallet      Italian        310.0
+     1004                3.8           Cash    Fast Food        180.0
+     1005                4.7           Card       Indian        560.0
+     1006                4.0         Wallet      Chinese        275.5
+     1007                NaN           Cash      Italian        390.0
+     1008                3.5           Card    Fast Food        150.0
+     1009                4.1         Wallet       Indian        620.0
+     1010                4.8           Cash      Chinese        340.0
+     1011                3.9           Card      Italian        225.0
+     1012                4.3         Wallet    Fast Food        480.0
+
+Missing values after filling:
+order_id             0
+restaurant_rating    0
+payment_method       0
+cuisine_type         0
+order_value          0
+dtype: int64
+
+Final preprocessed dataset:
+ order_id  restaurant_rating  order_value  payment_method_Card  payment_method_Cash  payment_method_Wallet  cuisine_type_Chinese  cuisine_type_Fast Food  cuisine_type_Indian  cuisine_type_Italian
+     1001           0.769231     0.212766                    0                    1                      0                     0                       0                    1                     0
+     1002           0.538462     0.575532                    1                    0                      0                     1                       0                    0                     0
+     1003           0.523077     0.340426                    0                    0                      1                     0                       0                    0                     1
+     1004           0.230769     0.063830                    0                    1                      0                     0                       1                    0                     0
+     1005           0.923077     0.872340                    1                    0                      0                     0                       0                    1                     0
+     1006           0.384615     0.267021                    0                    0                      1                     1                       0                    0                     0
+     1007           0.523077     0.510638                    0                    1                      0                     0                       0                    0                     1
+     1008           0.000000     0.000000                    1                    0                      0                     0                       1                    0                     0
+     1009           0.461538     1.000000                    0                    0                      1                     0                       0                    1                     0
+     1010           1.000000     0.404255                    0                    1                      0                     1                       0                    0                     0
+     1011           0.307692     0.159574                    1                    0                      0                     0                       0                    0                     1
+     1012           0.615385     0.702128                    0                    0                      1                     0                       1                    0                     0
+
+ERROR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

@@ -1,0 +1,31 @@
+CLASSIFICATION REPORT
+                   precision    recall  f1-score   support
+
+Not Cancelled (0)       0.94      0.94      0.94        32
+    Cancelled (1)       0.75      0.75      0.75         8
+
+         accuracy                           0.90        40
+        macro avg       0.84      0.84      0.84        40
+     weighted avg       0.90      0.90      0.90        40
+
+CONFUSION MATRIX (rows = actual, columns = predicted)
+          Predicted 0  Predicted 1
+Actual 0           30            2
+Actual 1            2            6
+
+TN (correctly predicted not cancelled): 30
+FP (false cancellation alert):          2
+FN (missed cancellation):               2
+TP (correctly predicted cancelled):     6
+
+ERROR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

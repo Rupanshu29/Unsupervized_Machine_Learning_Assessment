@@ -1,0 +1,76 @@
+
+================================================
+ FOOD DELIVERY CUSTOMER INTELLIGENCE SYSTEM
+================================================
+1. View Statistical Summary
+2. Predict Cancellation Risk for a New Order
+3. Run Customer Segmentation
+4. Exit
+Select an option (1-4): 
+STATISTICAL SUMMARY
+
+order_value
+Mean: 642.39
+Median: 636.38
+Standard deviation: 315.94
+Skewness: approximately symmetrical (skew value = -0.00)
+Interpretation: Values are fairly balanced around the centre.
+
+delivery_distance_km
+Mean: 9.51
+Median: 9.81
+Standard deviation: 5.00
+Skewness: approximately symmetrical (skew value = -0.04)
+Interpretation: Values are fairly balanced around the centre.
+
+================================================
+ FOOD DELIVERY CUSTOMER INTELLIGENCE SYSTEM
+================================================
+1. View Statistical Summary
+2. Predict Cancellation Risk for a New Order
+3. Run Customer Segmentation
+4. Exit
+Select an option (1-4): 
+CUSTOMER SEGMENTATION (K-Means, k=3)
+Cluster 0: 64 customers
+Cluster 1: 61 customers
+Cluster 2: 55 customers
+
+Cluster centroids (original units):
+   monthly_orders  avg_order_value  avg_delivery_rating
+0           17.05           448.20                 4.18
+1           35.02           835.00                 4.63
+2            5.84           218.33                 4.61
+
+================================================
+ FOOD DELIVERY CUSTOMER INTELLIGENCE SYSTEM
+================================================
+1. View Statistical Summary
+2. Predict Cancellation Risk for a New Order
+3. Run Customer Segmentation
+4. Exit
+Select an option (1-4): 
+PREDICT CANCELLATION RISK
+Enter order value (₹, greater than 0): Enter delivery distance in km (0 to 100): Enter restaurant rating (1 to 5): Result: Low Cancellation Risk
+Predicted cancellation probability: 0.00%
+
+================================================
+ FOOD DELIVERY CUSTOMER INTELLIGENCE SYSTEM
+================================================
+1. View Statistical Summary
+2. Predict Cancellation Risk for a New Order
+3. Run Customer Segmentation
+4. Exit
+Select an option (1-4): Thank you. Exiting the program.
+
+ERROR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
